@@ -3,7 +3,7 @@ lockfile = true
 minimum_release_age = "3d"
 
 [tools]
-go = "1.27.4"
+go = "1.27.5"
 golangci-lint = "2.15.0"
 goreleaser = "2.20.3"
 rumdl = "v0.3.6"
